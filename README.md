@@ -142,3 +142,8 @@ Expected result:
 ## Known Issues
 
 This app uses simple JSON files instead of a database. It is best for learning OOP, CLI tools, and basic persistence.
+
+## Future Improvements
+- Add due date validation
+- Add project-task relationships
+- Add user lookup by email
